@@ -11,3 +11,8 @@ fi
 
 # 推送
 git push origin master 2>&1
+
+# 同步通用知识文档到 xpeng-notes
+if [ -x /home/liyw16/Notes/sync-xpeng-notes.sh ]; then
+    /home/liyw16/Notes/sync-xpeng-notes.sh 2>&1 || true
+fi
